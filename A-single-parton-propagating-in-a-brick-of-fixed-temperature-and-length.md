@@ -1,8 +1,8 @@
 ## Configuring the XML option file in JETSCAPE
 
+Example of XML for the brick test:
 ```
-# Example of XML for the brick test
-
+Code
 ```
 
 ## Running

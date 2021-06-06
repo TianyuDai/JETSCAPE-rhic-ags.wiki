@@ -39,7 +39,7 @@ CD into the cloned repository.  Get external packages
 ```
 cd JETSCAPE-rhic-ags
 cd external_packages
-bash get_music.sh ; bash get_freestream-milne.sh 
+bash get_music.sh 
 cd ..
 ```
 
@@ -47,7 +47,7 @@ Create a directory called build.  CD into the build directory and build JETSCAPE
 ```
 mkdir build
 cd build
-cmake ..
+cmake -DUSE_MUSIC=ON ../
 make -j
 ```
 

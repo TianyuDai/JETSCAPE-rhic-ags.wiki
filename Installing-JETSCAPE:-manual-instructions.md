@@ -1,9 +1,9 @@
 # Get PYTHIA and install it
 ```
-wget https://pythia.org/download/pythia83/pythia8305.tgz
-tar zxf pythia8305.tgz
-mv pythia8305.tgz pythia8305
-cd pythia8305
+wget https://pythia.org/download/pythia82/pythia8235.tgz
+tar zxf pythia8235.tgz
+mv pythia8235.tgz pythia8235
+cd pythia8235
 ./configure
 make -j
 make install

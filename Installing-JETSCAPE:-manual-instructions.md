@@ -1,9 +1,9 @@
 # Get PYTHIA and install it
 ```
-wget http://home.thep.lu.se/~torbjorn/pythia8/pythia8235.tgz
-tar zxf pythia8235.tgz
-mv pythia8235.tgz pythia8235
-cd pythia8235
+wget https://pythia.org/download/pythia83/pythia8305.tgz
+tar zxf pythia8305.tgz
+mv pythia8235.tgz pythia8305
+cd pythia8305
 ./configure
 make -j
 make install
@@ -32,8 +32,8 @@ export GSL_ROOT_DIR=$(gsl-config --prefix)
 export JETSCAPE_DIR=`readlink -f .`
 export SMASH_DIR=${JETSCAPE_DIR}/external_packages/smash/smash_code
 export PYTHIAINSTALLDIR=`readlink -f ..`
-export PYTHIA8DIR=${PYTHIAINSTALLDIR}/pythia8235
-export PYTHIA8_ROOT_DIR=${PYTHIAINSTALLDIR}/pythia8235
+export PYTHIA8DIR=${PYTHIAINSTALLDIR}/pythia8305
+export PYTHIA8_ROOT_DIR=${PYTHIAINSTALLDIR}/pythia8305
 export CC=gcc
 export CXX=g++
 export OpenMP_CXX=g++

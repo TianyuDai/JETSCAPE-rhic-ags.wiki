@@ -53,6 +53,10 @@ make -j
 
 At this point, JETSCAPE is ready to be used!
 
-# Alternative installation: Manual
+# Alternative installation: from source codes
 
 The [manual installation instructions](https://github.com/TianyuDai/JETSCAPE-rhic-ags/wiki/Installing-JETSCAPE:-manual-instructions) are relatively straightforward, although your mileage may vary depending on your OS and the libraries already installed on your workstation.
+
+# Alternative installation: Docker
+
+Installation instructions with Docker are available on a (separate Wiki): [https://github.com/JETSCAPE/JETSCAPE/wiki/Docker:-Installation]. So steps may need to be modified. Please ask for help on Slack if you need to use the Docker instructions.

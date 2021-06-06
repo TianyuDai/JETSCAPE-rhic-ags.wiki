@@ -56,7 +56,7 @@ Get external packages
 ```
 cd JETSCAPE-rhic-ags
 cd external_packages
-bash get_music.sh ; bash get_freestream-milne.sh 
+bash get_music.sh
 cd ..
 ```
 
@@ -64,6 +64,6 @@ cd ..
 ```
 mkdir build
 cd build
-cmake -Dmusic=on -Dfreestream=on ../
+cmake -DUSE_MUSIC=ON ../
 make -j
 ```

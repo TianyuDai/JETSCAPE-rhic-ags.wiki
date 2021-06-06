@@ -17,7 +17,7 @@ If you don't, you will first have to [install Singularity](https://github.com/Ti
 
 Create a Singularity container of JETSCAPE built from the Docker container available on Docker Hub.  Note that v1.4 does not refer to the version of JETSCAPE.  The versioning on Docker Hub is different.  Using the --sandbox flag creates the JETSCAPE Singularity container as a writable directory.  The directory name chosen here is "jetbox".  You can create any directory name you prefer.
 
-This command creates the Singularity container with the required software prerequisites to run JETSCAPE. * Only run this command in a directory that has sufficient disk space. *
+This command creates the Singularity container with the required software prerequisites to run JETSCAPE. **Only run this command in a directory that has a couple Gb of disk space.**
 ```
 singularity build --sandbox jetbox docker://jetscape/base:v1.4
 ```

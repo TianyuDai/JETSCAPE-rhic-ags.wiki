@@ -1,4 +1,5 @@
 # Get PYTHIA and install it
+```
 wget http://home.thep.lu.se/~torbjorn/pythia8/pythia8235.tgz
 tar zxf pythia8235.tgz
 mv pythia8235.tgz pythia8235
@@ -7,6 +8,7 @@ cd pythia8235
 make -j
 make install
 cd ..
+```
 
 # Get the Eigen library
 wget -O eigen.tar.bz2 https://gitlab.com/libeigen/eigen/-/archive/3.3.9/eigen-3.3.9.tar.bz2

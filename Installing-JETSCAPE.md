@@ -35,9 +35,16 @@ cd rhic_ags_school
 git clone https://github.com/TianyuDai/JETSCAPE-rhic-ags
 ```
 
-CD into the cloned repository.  Create a directory called build.  CD into the build directory and build JETSCAPE.
+CD into the cloned repository.  Get external packages
 ```
 cd JETSCAPE-rhic-ags
+cd external_packages
+bash get_music.sh ; bash get_freestream-milne.sh 
+cd ..
+```
+
+Create a directory called build.  CD into the build directory and build JETSCAPE.
+```
 mkdir build
 cd build
 cmake ..

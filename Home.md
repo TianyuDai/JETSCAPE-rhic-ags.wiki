@@ -4,6 +4,15 @@ This Github repository is a copy of the latest version of JETSCAPE Framework as 
 
 You can find the installation instructions [here](https://github.com/TianyuDai/JETSCAPE-rhic-ags/wiki/Installation-instructions).
 
-The summary of the hands-on session for the first day can be found [here](https://github.com/TianyuDai/JETSCAPE-rhic-ags/wiki/Installation-instructions).
+The summary of the hands-on session for the first day can be found below.
 
-The summary of the hands-on session for the second day can be found [here](https://github.com/TianyuDai/JETSCAPE-rhic-ags/wiki/Installation-instructions).
+# Running JETSCAPE for the first time
+Once the JETSCAPE framework is compiled, the file "runJetscape" is created in the build directory. Any additional information passed to the framework is passed through an XML file. For example:
+```
+./runJetscape ../config/jetscape_user_PP19.xml
+```
+
+# Exercices:
+- [A single parton propagating in a brick of fixed temperature and length](https://github.com/TianyuDai/JETSCAPE-rhic-ags/wiki/Installation-instructions).
+- [Jet/hadron production in proton-proton with the JETSCAPE framework](https://github.com/TianyuDai/JETSCAPE-rhic-ags/wiki/Installation-instructions).
+- [Simple example of parton energy loss](https://github.com/TianyuDai/JETSCAPE-rhic-ags/wiki/Installation-instructions).

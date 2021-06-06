@@ -13,6 +13,6 @@ Once the JETSCAPE framework is compiled, the file "runJetscape" is created in th
 ```
 
 # Exercices:
-- [A single parton propagating in a brick of fixed temperature and length](https://github.com/TianyuDai/JETSCAPE-rhic-ags/wiki/Installation-instructions).
-- [Jet/hadron production in proton-proton with the JETSCAPE framework](https://github.com/TianyuDai/JETSCAPE-rhic-ags/wiki/Installation-instructions).
-- [Simple example of parton energy loss](https://github.com/TianyuDai/JETSCAPE-rhic-ags/wiki/Installation-instructions).
+- [A single parton propagating in a brick of fixed temperature and length](https://github.com/TianyuDai/JETSCAPE-rhic-ags/wiki/A-single-parton-propagating-in-a-brick-of-fixed-temperature-and-length)
+- [Jet/hadron production in proton-proton with the JETSCAPE framework](https://github.com/TianyuDai/JETSCAPE-rhic-ags/wiki/Hadron-production-in-proton-proton-with-the-JETSCAPE-framework)
+- [Simple example of parton energy loss](https://github.com/TianyuDai/JETSCAPE-rhic-ags/wiki/Simple-example-of-parton-energy-loss)

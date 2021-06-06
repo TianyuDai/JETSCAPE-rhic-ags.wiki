@@ -55,4 +55,4 @@ At this point, JETSCAPE is ready to be used!
 
 # Alternative installation: Manual
 
-The [manual installation instructions]() are relatively straightforward, although your mileage may vary depending on your OS and the libraries already installed on your workstation.
+The [manual installation instructions](https://github.com/TianyuDai/JETSCAPE-rhic-ags/wiki/Installing-JETSCAPE:-manual-instructions) are relatively straightforward, although your mileage may vary depending on your OS and the libraries already installed on your workstation.

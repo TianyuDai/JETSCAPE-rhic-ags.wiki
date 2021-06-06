@@ -14,7 +14,7 @@ cd ..
 ```
 wget -O eigen.tar.bz2 https://gitlab.com/libeigen/eigen/-/archive/3.3.9/eigen-3.3.9.tar.bz2
 tar jxf eigen.tar.bz2
-mv eigen-eigen-323c052e1731 eigen
+mv eigen-3.3.9 eigen
 mv eigen.tar.bz2 eigen/
 ```
 

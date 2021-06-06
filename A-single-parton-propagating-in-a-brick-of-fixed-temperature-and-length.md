@@ -1,13 +1,13 @@
-# Configuring the XML option file in JETSCAPE
+## Configuring the XML option file in JETSCAPE
 
 
-# Running
+## Running
 
 
-# Understanding the raw ASCII JETSCAPE output
+## Understanding the raw ASCII JETSCAPE output
 
 
-# Processing the raw ASCII JETSCAPE output using "FinalStatePartons"
+## Processing the raw ASCII JETSCAPE output using "FinalStatePartons"
 
 
-# Calculating the single-parton energy distribution
+## Calculating the single-parton energy distribution

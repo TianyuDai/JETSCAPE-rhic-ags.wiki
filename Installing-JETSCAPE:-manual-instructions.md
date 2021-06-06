@@ -19,8 +19,8 @@ mv eigen.tar.bz2 eigen/
 ```
 
 # Define different environment variables
-# You can create a file "prepare.sh" with proper links to the different libraries
-# prepare.sh
+You can create a file "prepare.sh" with proper links to the different libraries
+prepare.sh:
 ---
 ```
 export EIGEN_INSTALL_DIR=`readlink -f ../eigen`
@@ -43,27 +43,23 @@ Then run:
 source prepare.sh
 ```
 
-# Clone JETSCAPE
+# Clone and compile JETSCAPE
 ```
-git clone https://github.com/JETSCAPE/JETSCAPE.git
+git clone https://github.com/TianyuDai/JETSCAPE-rhic-ags.git
 ```
 
-# Get external packages
+Get external packages
 ```
 cd JETSCAPE
 cd external_packages
 bash get_music.sh ; bash get_freestream-milne.sh 
-# bash get_music.sh ; bash get_freestream-milne.sh ; bash get_iS3D.sh ; bash get_smash.sh
 cd ..
 ```
-
-
 
 # Build JETSCAPE
 ```
 mkdir build
 cd build
 cmake -Dmusic=on -Dfreestream=on ../
-#cmake -Dmusic=on -DiS3D=on -Dsmash=on -Dfreestream=on ../
 make -j
 ```

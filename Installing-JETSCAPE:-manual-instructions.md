@@ -21,8 +21,11 @@ mv eigen.tar.bz2 eigen/
 # Define different environment variables
 
 You can create a file "prepare.sh" with proper links to the different libraries
-prepare.sh:
----
+```
+#emacs prepare.sh
+#vi prepare.sh
+```
+Content of "prepare.sh":
 ```
 export EIGEN_INSTALL_DIR=`readlink -f ../eigen`
 export EIGEN3_ROOT=`readlink -f ../eigen`

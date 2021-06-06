@@ -2,7 +2,7 @@
 ```
 wget https://pythia.org/download/pythia83/pythia8305.tgz
 tar zxf pythia8305.tgz
-mv pythia8235.tgz pythia8305
+mv pythia8305.tgz pythia8305
 cd pythia8305
 ./configure
 make -j

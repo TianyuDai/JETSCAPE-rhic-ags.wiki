@@ -19,6 +19,7 @@ mv eigen.tar.bz2 eigen/
 ```
 
 # Define different environment variables
+
 You can create a file "prepare.sh" with proper links to the different libraries
 prepare.sh:
 ---

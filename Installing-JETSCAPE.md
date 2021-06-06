@@ -46,9 +46,6 @@ make -j
 
 At this point, JETSCAPE is ready to be used!
 
-
-# Alternative installation: Docker
-
-
 # Alternative installation: Manual
 
+The [manual installation instructions]() are relatively straightforward, although your mileage may vary depending on your OS and the libraries already installed on your workstation.

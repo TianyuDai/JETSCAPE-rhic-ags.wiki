@@ -27,14 +27,14 @@ You can create a file "prepare.sh" with proper links to the different libraries
 ```
 Content of "prepare.sh":
 ```
-export EIGEN_INSTALL_DIR=`readlink -f ../eigen`
-export EIGEN3_ROOT=`readlink -f ../eigen`
+export EIGEN_INSTALL_DIR=`readlink -f ./eigen`
+export EIGEN3_ROOT=`readlink -f ./eigen`
 export GSL=$(gsl-config --prefix)
 export GSL_HOME=$(gsl-config --prefix)
 export GSL_ROOT_DIR=$(gsl-config --prefix)
 export JETSCAPE_DIR=`readlink -f .`
 export SMASH_DIR=${JETSCAPE_DIR}/external_packages/smash/smash_code
-export PYTHIAINSTALLDIR=`readlink -f ..`
+export PYTHIAINSTALLDIR=`readlink -f .`
 export PYTHIA8DIR=${PYTHIAINSTALLDIR}/pythia8235
 export PYTHIA8_ROOT_DIR=${PYTHIAINSTALLDIR}/pythia8235
 export CC=gcc

@@ -11,12 +11,44 @@ You will first want to verify if you have Singularity installed on your workstat
 singularity --version
 ```
 
-If you don't, you will first have to install Singularity. If installing Singularity is not an option, try the Docker or manual installation.
+If you don't, you will first have to [install Singularity](https://github.com/TianyuDai/JETSCAPE-rhic-ags/wiki/Installing-Singularity). If installing Singularity is not an option, try the Docker or manual installation.
+
+### Install JETSCAPE in a Singularity Container
+
+Create a Singularity container of JETSCAPE built from the Docker container available on Docker Hub.  Note that v1.4 does not refer to the version of JETSCAPE.  The versioning on Docker Hub is different.  Using the --sandbox flag creates the JETSCAPE Singularity container as a writable directory.  The directory name chosen here is "jetbox".  You can create any directory name you prefer.
+
+This command creates the Singularity container with the required software prerequisites to run JETSCAPE.
+```
+singularity build --sandbox jetbox docker://jetscape/base:v1.4
+```
+
+Shell into the newly built container.
+```
+singularity shell --writable jetbox
+```
+This last command essentially created a virtual machine where all the libraries required are available to compile and run JETSCAPE.
+
+Create a directory called "rhic_ags_school". CD into that new directory and clone JETSCAPE.
+```
+mkdir /rhic_ags_school
+cd rhic_ags_school
+git clone https://github.com/TianyuDai/JETSCAPE-rhic-ags
+```
+
+CD into the cloned repository.  Create a directory called build.  CD into the build directory and build JETSCAPE.
+```
+cd JETSCAPE-rhic-ags
+mkdir build
+cd build
+cmake ..
+make -j
+```
+
+At this point, JETSCAPE is ready to be used!
 
 
+# Alternative installation: Docker
 
 
+# Alternative installation: Manual
 
-
-
-We recommend install JETSCAPE using Singularity. See [Run JETSCAPE using Singularity](https://github.com/JETSCAPE/JETSCAPE/wiki/singularity-local) for reference. To install and run JETSCAPE using other methods, see [JETSCAPE installation](https://github.com/JETSCAPE/JETSCAPE/wiki/JETSCAPE-Installation) for reference. 

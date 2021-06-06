@@ -54,7 +54,7 @@ git clone https://github.com/TianyuDai/JETSCAPE-rhic-ags.git
 
 Get external packages
 ```
-cd JETSCAPE
+cd JETSCAPE-rhic-ags
 cd external_packages
 bash get_music.sh ; bash get_freestream-milne.sh 
 cd ..

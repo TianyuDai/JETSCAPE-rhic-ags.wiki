@@ -31,7 +31,7 @@ This last command essentially created a virtual machine where all the libraries 
 Create a directory called "rhic_ags_school". CD into that new directory and clone JETSCAPE.
 ```
 mkdir /rhic_ags_school
-cd rhic_ags_school
+cd /rhic_ags_school
 git clone https://github.com/TianyuDai/JETSCAPE-rhic-ags
 ```
 

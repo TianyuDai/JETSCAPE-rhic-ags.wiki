@@ -48,6 +48,7 @@ cd /rhic_ags_school
 > ### Mounting an external directory
 >
 > CD in a repository where you have plenty of disk space and try to start singularity while specifying a certain directory that should be mounted inside the container:
+> 
 > (replace "/scratch" by the directory you want to mount)
 > ```
 > singularity build --sandbox jetbox docker://jetscape/base:v1.4

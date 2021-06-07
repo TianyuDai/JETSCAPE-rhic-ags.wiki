@@ -29,7 +29,7 @@ singularity shell --writable jetbox
 This last command essentially created a virtual machine where all the libraries required are available to compile and run JETSCAPE.
 
 ---
-** On RCF (RHIC computing facility) **
+### On RCF (RHIC computing facility)
 
 CD in a repository where you have plenty of disk space (say "/sphenix/u/...") and try the following:
 ```
@@ -39,7 +39,7 @@ singularity shell jet.sif
 ---
 
 ---
-** Mounting an external directory **
+### Mounting an external directory
 
 CD in a repository where you have plenty of disk space and try to start singularity while specifying a certain directory that should be mounted inside the container:
 ```

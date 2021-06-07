@@ -5,7 +5,7 @@ Using the proper configuration file, `JETSCAPE-rhic-ags/config/jetscape_user_pp2
   
   <nEvents> 500 </nEvents>
   
-  <outputFilename>/rhic_ags_school/JETSCAPE-output/pp2760/500.000000</outputFilename>
+  <outputFilename>../../JETSCAPE-output/pp2760/500.000000</outputFilename>
   <JetScapeWriterAscii> on </JetScapeWriterAscii>
   
   

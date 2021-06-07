@@ -28,12 +28,20 @@ singularity shell --writable jetbox
 ```
 This last command essentially created a virtual machine where all the libraries required are available to compile and run JETSCAPE.
 
+Create a directory called "rhic_ags_school" and CD into it.
+```
+mkdir /rhic_ags_school
+cd /rhic_ags_school
+```
+
 > ### On RCF (RHIC computing facility)
 >
 > CD in a repository where you have plenty of disk space (say "/sphenix/u/...") and try the following:
 > ```
 > singularity build jet.sif docker://jetscape/base:v1.4
 > singularity shell jet.sif
+> mkdir rhic_ags_school
+> cd rhic_ags_school
 > ```
 
 > ### Mounting an external directory
@@ -46,10 +54,8 @@ This last command essentially created a virtual machine where all the libraries 
 > ```
 > ---
 
-Create a directory called "rhic_ags_school". CD into that new directory and clone JETSCAPE.
+Clone JETSCAPE.
 ```
-mkdir /rhic_ags_school
-cd /rhic_ags_school
 git clone https://github.com/TianyuDai/JETSCAPE-rhic-ags
 ```
 

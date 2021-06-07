@@ -1,3 +1,4 @@
+- [Home](https://github.com/TianyuDai/JETSCAPE-rhic-ags/wiki)
 - [Installation instructions](https://github.com/TianyuDai/JETSCAPE-rhic-ags/wiki/Installing-JETSCAPE)
 - Examples:
     + [Single parton in brick](https://github.com/TianyuDai/JETSCAPE-rhic-ags/wiki/A-single-parton-propagating-in-a-brick-of-fixed-temperature-and-length)

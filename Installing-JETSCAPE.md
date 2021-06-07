@@ -52,7 +52,7 @@ cd /rhic_ags_school
 > (replace "/scratch" by the directory you want to mount)
 > ```
 > singularity build --sandbox jetbox docker://jetscape/base:v1.4
-> singularity shell --writable  --bind /scratch:/mnt/ jetbox_bing
+> singularity shell --writable  --bind /scratch:/mnt/ jetbox_bind
 > cd /mnt
 > mkdir rhic_ags_school
 > cd rhic_ags_school

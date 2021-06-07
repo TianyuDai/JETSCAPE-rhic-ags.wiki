@@ -44,7 +44,7 @@ This last command essentially created a virtual machine where all the libraries 
 > singularity shell --writable  --bind /scratch:/mnt/ jetbox_bing
 > ```
 > 
-> (replace "/scratch" by the directory you want to mount)
+>  (replace "/scratch" by the directory you want to mount)
 > ---
 
 Create a directory called "rhic_ags_school". CD into that new directory and clone JETSCAPE.

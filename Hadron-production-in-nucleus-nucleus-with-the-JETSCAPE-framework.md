@@ -5,7 +5,7 @@ Use the configuration file `JETSCAPE-rhic-ags/config/jetscape-user-AA200.xml` to
   
   <nEvents> 500 </nEvents>
   
-  <outputFilename>/rhic-ags-school/JETSCAPE-output/AuAu200/60.000000</outputFilename>
+  <outputFilename>../../JETSCAPE-output/AuAu200/60.000000</outputFilename>
   <JetScapeWriterAscii> on </JetScapeWriterAscii>
 
   <ReuseHydro> True </ReuseHydro>
@@ -16,10 +16,7 @@ Use the configuration file `JETSCAPE-rhic-ags/config/jetscape-user-AA200.xml` to
 
   
   <IS>
-    
-    
-    
-    
+
     <grid_max_x> 15 </grid_max_x>
     <grid_max_y> 15 </grid_max_y>
     <grid_max_z> 0.0 </grid_max_z>
@@ -37,7 +34,6 @@ Use the configuration file `JETSCAPE-rhic-ags/config/jetscape-user-AA200.xml` to
                 </TransInputs>
                 <LongiInputs jacobian="0.8" mean-coeff="0.0" skew-coeff="0.0" skew-type="1" std-coeff="100.0">
                 </LongiInputs>
-
 
     </Trento>
   </IS>

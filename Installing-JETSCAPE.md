@@ -39,12 +39,11 @@ This last command essentially created a virtual machine where all the libraries 
 > ### Mounting an external directory
 >
 > CD in a repository where you have plenty of disk space and try to start singularity while specifying a certain directory that should be mounted inside the container:
+> (replace "/scratch" by the directory you want to mount)
 > ```
 > singularity build --sandbox jetbox docker://jetscape/base:v1.4
 > singularity shell --writable  --bind /scratch:/mnt/ jetbox_bing
 > ```
-> 
->  (replace "/scratch" by the directory you want to mount)
 > ---
 
 Create a directory called "rhic_ags_school". CD into that new directory and clone JETSCAPE.

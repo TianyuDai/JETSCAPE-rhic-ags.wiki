@@ -1,5 +1,5 @@
 # Configuring p+p collisions
-Using the proper configuration file, `JETSCAPE-rhic-ags/config/jetscape_user_pp2760.xml`, to generate p+p events as $\sqrt{S_{NN}} = 2760$~GeV. 
+Using the proper configuration file, `JETSCAPE-rhic-ags/config/jetscape_user_pp2760.xml`, to generate p+p events with the center of energy at 2760 GeV. 
 ```
 <jetscape>
   

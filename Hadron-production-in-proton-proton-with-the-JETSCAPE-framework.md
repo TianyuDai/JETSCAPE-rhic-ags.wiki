@@ -1,19 +1,18 @@
 # Configuring p+p collisions
-Using the proper configuration file, JETSCAPE/config/jetscape_user_pp2760.xml, to generate p+p events as $\sqrt{S_{NN}} = 2760$~GeV. 
+Using the proper configuration file, `JETSCAPE-rhic-ags/config/jetscape_user_pp2760.xml`, to generate p+p events as $\sqrt{S_{NN}} = 2760$~GeV. 
 ```
-<?xml version='1.0' encoding='utf-8'?>
 <jetscape>
   
   <nEvents> 500 </nEvents>
   
-  <outputFilename updated="yes">/home/jetscape-user/JETSCAPE/build/../../JETSCAPE-output/pp2760/500.000000</outputFilename>
+  <outputFilename>/rhic_ags_school/JETSCAPE-output/pp2760/500.000000</outputFilename>
   <JetScapeWriterAscii> on </JetScapeWriterAscii>
   
   
   <Hard>
     <PythiaGun>
-      <pTHatMin updated="yes">500.0</pTHatMin>
-      <pTHatMax updated="yes">1380.0</pTHatMax>
+      <pTHatMin>500.0</pTHatMin>
+      <pTHatMax>1380.0</pTHatMax>
       <eCM>2760</eCM>
     </PythiaGun>
   </Hard>
@@ -41,12 +40,13 @@ Using the proper configuration file, JETSCAPE/config/jetscape_user_pp2760.xml, t
 # Run p+p collisions
 Run the p+p events using the configuration file
 ```
-cd build
+mkdir /rhic_ags_school/JETSCAPE-output/pp2760
+cd /rhic_ags_school/JETSCAPE-rhic-ags/build
 ./runJetscape ../config/jetscape_user_pp2760.xml
 ```
 
 Use a python script to generate p+p events for different pTHatBins, and run the p+p events with corresponding configuration file. 
-The python script is JETSCAPE/analysis/ppEventGenerator.py: 
+The python script is `JETSCAPE-rhic-ags/analysis/ppEventGenerator.py`: 
 ```
 #!/usr/bin/env python
 
@@ -91,6 +91,70 @@ python3 ppEventGenerator.py
 ```
 
 # Analyze p+p collisions
-Check the code "JETSCAPE-rhich-ags/analysis/ppAnalysis.cc", which reads JETSCAPE Ascii output file and processes the final hadron information. 
+Check the code `JETSCAPE-rhich-ags/analysis/ppAnalysis.cc`, which reads JETSCAPE Ascii output file and processes the final hadron information. 
 
 The framework `JETSCAPE-rhic-ags` is modified to read to cross section information for each pTHatBin. This modification is not included in public version of JETSCAPE. 
+`JETSCAPE-rhich-ags/src/framework/StringTokenizer.cc` has been added this part: 
+```
+bool StringTokenizer::isSigmaGenEntry() const {
+  if (buffer.length() == 0)
+    return false; 
+  if (buffer.find("# sigmaGen") < 100)
+    return true; 
+  return false; 
+}
+
+bool StringTokenizer::isSigmaErrEntry() const {
+  if (buffer.length() == 0)
+    return false; 
+  if (buffer.find("# sigmaErr") < 100)
+    return true; 
+  return false; 
+}
+```
+`JETSCAPE-rhich-ags/src/reader/JetScapeReader.cc` has been added this part:
+```
+if (strT.isSigmaGenEntry()) {
+      string token_s;
+      while (!strT.done()) {
+        token_s = strT.next();
+        if (token_s.compare("#") != 0 && token_s.compare("sigmaGen") != 0) sigmaGen = stod(token_s); 
+      }
+      continue;  
+}
+
+if (strT.isSigmaErrEntry()) {
+      string token_s;
+      while (!strT.done()) {
+        token_s = strT.next();
+        if (token_s.compare("#") != 0 && token_s.compare("sigmaErr") != 0) sigmaErr = stod(token_s); 
+     }
+     continue;  
+}
+```
+We use `JETSCAPE-rhich-ags/analysis/ppAnalysis.cc` to analyze p+p collisions. To get it run with JETSCAPE, we should re-compile the framework. 
+
+Add the following lines to `JETSCAPE-rhic-ags/CMakeList.txt`: 
+```
+include_directories(./analysis/ )
+
+add_executable(ppAnalysis ./analysis/ppAnalysis.cc)
+target_link_libraries(ppAnalysis JetScape )
+```
+
+Run the following command to re-compile: 
+```
+cd /rhic_ags_school/JETSCAPE-rhic-ags/build
+cmake -DUSE_MUSIC=ON ..
+make -j4
+./ppAnalysis
+```
+The processed data will be created in `/rhic_ags_school/JETSCAPE-output/pp2760/pp2760_chargedHadron.txt`. 
+
+# p+p results
+Plot p+p cross section using a python script and compare the results with CMS12 data: 
+```
+python3 /rhic_ags_school/JETSCAPE-rhic-ags/analysis/plot_pp2760_charged_hadron.py
+```
+The figure of charged hadron cross section will be generated in `/rhic_ags_school/JETSCAPE-output/pp2760/pp2760_chargedHadron_data_compare.pdf`. 
+ 

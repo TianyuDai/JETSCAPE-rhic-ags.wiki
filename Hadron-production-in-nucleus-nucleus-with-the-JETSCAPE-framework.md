@@ -104,3 +104,51 @@ cd /rhic-ags-school/JETSCAPE-rhic-ags/build
 cp ../analysis/AAEventGenerator.py .
 python3 AAEventGenerator.py
 ```
+
+# Run p+p collision
+Modify `JETSCAPE-rhic-ags/config/jetscape_user_pp2760.xml` to run p+p collisions at the center of mass energy 200 GeV. 
+
+Write a new configuration file `JETSCAPE-rhic-ags/config/jetscape_user_pp200.xml` based on `JETSCAPE-rhic-ags/config/jetscape_user_pp200.xml`: 
+```
+<jetscape>
+  
+  <nEvents> 500 </nEvents>
+  
+  <outputFilename> /../../JETSCAPE-output/pp200/60.000000 </outputFilename>
+  <JetScapeWriterAscii> on </JetScapeWriterAscii>
+  
+  
+  <Hard>
+    <PythiaGun>
+      <pTHatMin>60.0</pTHatMin>
+      <pTHatMax>100.0</pTHatMax>
+      <eCM>200</eCM>
+    </PythiaGun>
+  </Hard>
+  
+  
+  <Eloss>
+    <Matter> 
+      <Q0> 1.0 </Q0>
+      <in_vac> 1 </in_vac>
+      <vir_factor> 0.25 </vir_factor>
+      <recoil_on> 0 </recoil_on>
+      <broadening_on> 0 </broadening_on>
+      <brick_med> 0 </brick_med>
+    </Matter>
+  </Eloss>
+  
+  
+  <JetHadronization>
+    <name>colored</name>
+  </JetHadronization>
+  
+</jetscape>
+```
+
+Use the python script `ppEventGenerator.py` to generate p+p collisions at different pTHatBins: 
+```
+mkdir /rhic-ags-school/JETSCAPE-output/pp200
+cd /rhic-ags-school/JETSCAPE-ags-rhic/build
+python3 ppEventGenerator.py
+```

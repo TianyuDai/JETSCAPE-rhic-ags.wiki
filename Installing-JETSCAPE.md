@@ -34,6 +34,7 @@ mkdir /rhic_ags_school
 cd /rhic_ags_school
 ```
 
+---
 > ### On RCF (RHIC computing facility)
 >
 > CD in a repository where you have plenty of disk space (say "/sphenix/u/...") and try the following:
@@ -43,7 +44,7 @@ cd /rhic_ags_school
 > mkdir rhic_ags_school
 > cd rhic_ags_school
 > ```
-
+---
 > ### Mounting an external directory
 >
 > CD in a repository where you have plenty of disk space and try to start singularity while specifying a certain directory that should be mounted inside the container:
@@ -55,7 +56,7 @@ cd /rhic_ags_school
 > mkdir rhic_ags_school
 > cd rhic_ags_school
 > ```
-> ---
+---
 
 Clone JETSCAPE.
 ```

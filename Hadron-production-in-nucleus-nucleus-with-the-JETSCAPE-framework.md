@@ -1,5 +1,5 @@
 # Configuring A+A collisions
-Use the configuration file `JETSCAPE-rhic-ags/config/jetscape-user-AA200.xml` to generate A+A events at $\sqrt{S_{NN}} = 200$~GeV: 
+Use the configuration file `JETSCAPE-rhic-ags/config/jetscape-user-AA200.xml` to generate A+A events with the center of mass energy 200 GeV: 
 ```
 <jetscape>
   

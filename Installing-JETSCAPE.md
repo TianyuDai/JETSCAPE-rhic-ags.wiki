@@ -43,6 +43,7 @@ This last command essentially created a virtual machine where all the libraries 
 > singularity build --sandbox jetbox docker://jetscape/base:v1.4
 > singularity shell --writable  --bind /scratch:/mnt/ jetbox_bing
 > ```
+> 
 > (replace "/scratch" by the directory you want to mount)
 > ---
 

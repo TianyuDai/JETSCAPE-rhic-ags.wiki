@@ -29,13 +29,13 @@ singularity shell --writable jetbox
 This last command essentially created a virtual machine where all the libraries required are available to compile and run JETSCAPE.
 
 ---
-### On RCF (RHIC computing facility)
+    ### On RCF (RHIC computing facility)
 
-CD in a repository where you have plenty of disk space (say "/sphenix/u/...") and try the following:
-```
-singularity build jet.sif docker://jetscape/base:v1.4
-singularity shell jet.sif
-```
+    CD in a repository where you have plenty of disk space (say "/sphenix/u/...") and try the following:
+    ```
+    singularity build jet.sif docker://jetscape/base:v1.4
+    singularity shell jet.sif
+    ```
 ---
 
 ---

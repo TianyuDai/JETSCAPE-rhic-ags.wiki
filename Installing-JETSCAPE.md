@@ -51,6 +51,9 @@ cd /rhic_ags_school
 > ```
 > singularity build --sandbox jetbox docker://jetscape/base:v1.4
 > singularity shell --writable  --bind /scratch:/mnt/ jetbox_bing
+> cd /mnt
+> mkdir rhic_ags_school
+> cd rhic_ags_school
 > ```
 > ---
 

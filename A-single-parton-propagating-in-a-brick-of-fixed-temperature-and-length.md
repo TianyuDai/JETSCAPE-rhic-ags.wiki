@@ -1,6 +1,6 @@
 ## Configuring the XML option file in JETSCAPE
 
-Example of XML for the brick test:
+Example of XML for the brick test, JETSCAPE/config/jetscape_user_brick.xml:
 ```
 <?xml version="1.0"?>
 
@@ -57,6 +57,7 @@ Understanding the raw ASCII JETSCAPE output and processing the raw ASCII JETSCAP
 
 
 ## Calculating the single-parton energy distribution using Python script
+JETSCAPE/analysis/plot_energy_distribution.py
 
 ```
 import numpy as np

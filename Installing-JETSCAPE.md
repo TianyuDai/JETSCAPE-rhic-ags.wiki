@@ -41,6 +41,7 @@ cd /rhic_ags_school
 > ```
 > singularity build jet.sif docker://jetscape/base:v1.4
 > singularity shell jet.sif
+> cd /sphenix/user/...
 > mkdir rhic_ags_school
 > cd rhic_ags_school
 > ```

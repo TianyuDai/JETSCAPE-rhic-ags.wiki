@@ -94,4 +94,4 @@ The [manual installation instructions](https://github.com/TianyuDai/JETSCAPE-rhi
 
 # Alternative installation: Docker
 
-Installation instructions with Docker are available on a [separate Wiki](https://github.com/JETSCAPE/JETSCAPE/wiki/Docker:-Installation). Some steps may need to be modified. Please ask for help on Slack if you need to use the Docker instructions.
+Installation instructions with Docker are not yet fully tests. You can find them [here](https://github.com/TianyuDai/JETSCAPE-rhic-ags/wiki/Installing-JETSCAPE:-Docker). Please ask for help on Slack if you need to use the Docker instructions.

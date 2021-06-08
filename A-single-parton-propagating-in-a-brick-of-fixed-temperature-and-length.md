@@ -50,13 +50,12 @@ cd /rhic-ags-school/JETSCAPE-rhic-ags/build
 ```
 
 ## Generating final state partons using Ascii output
+Understanding the raw ASCII JETSCAPE output and processing the raw ASCII JETSCAPE output using `JETSCAPE/examples/FinalStatePartons.cc`
 ```
 cd /rhic-ags-school/JETSCAPE-rhic-ags/build
 makedir ../../JETSCAPE-output
 ./FinalStatePartons brick_out.dat ../../JETSCAPE-output/my_final_state_partons.txt
 ```
-Understanding the raw ASCII JETSCAPE output and processing the raw ASCII JETSCAPE output using "JETSCAPE/examples/FinalStatePartons.cc"
-
 
 ## Calculating the single-parton energy distribution using Python script
 JETSCAPE/analysis/plot_energy_distribution.py

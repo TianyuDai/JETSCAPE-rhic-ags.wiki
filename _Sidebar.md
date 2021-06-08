@@ -5,4 +5,4 @@
     + [Implement a new module](https://github.com/TianyuDai/JETSCAPE-rhic-ags/wiki/Implement-a-new-energy-loss-module-in-JETSCAPE)
     + [Hadron production in p-p collisions](https://github.com/TianyuDai/JETSCAPE-rhic-ags/wiki/Hadron-production-in-proton-proton-with-the-JETSCAPE-framework)
     + [Hadron production in A-A collisions](https://github.com/TianyuDai/JETSCAPE-rhic-ags/wiki/Hadron-production-in-nucleus-nucleus-with-the-JETSCAPE-framework)
-    + [Adding a new module to energy loss directory](https://github.com/TianyuDai/JETSCAPE-rhic-ags/wiki/Implement-a-new-energy-loss-module-in-JETSCAPE)
+    + [Adding a parton energy loss module](https://github.com/TianyuDai/JETSCAPE-rhic-ags/wiki/Implement-a-new-energy-loss-module-in-JETSCAPE)

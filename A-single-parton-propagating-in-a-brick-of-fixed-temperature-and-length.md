@@ -56,20 +56,31 @@ makedir ../../JETSCAPE-output
 ```
 
 ## Calculating the single-parton energy distribution using Python script
-JETSCAPE/analysis/plot_energy_distribution.py
+JETSCAPE-rhic-ags/analysis/plot_energy_distribution.py
 
 ```
 import numpy as np
 import matplotlib.pyplot as plt
 
-data = np.loadtxt("my_final_state_partons.txt")
-energy_list = data.T[3]
+energy_list = []
+i_energy = 3
 n_bins = 100
+E0 = 120
+
+with open("../../JETSCAPE-output/my_final_state_partons.txt", "r") as data_file: 
+    lines = data_file.readlines()
+    for line in lines: 
+        if '#' in line:
+            continue
+        arr = line.split()
+        energy_list.append(float(arr[i_energy]))
 
 plt.figure()
 plt.hist(energy_list, n_bins, density=True, histtype='step', stacked=True, fill=False)
+plt.title("Energy distribution of final partons, $E_0 = 120$ GeV")
 plt.xlabel('E (GeV)')
 plt.ylabel('dN/dE')
 plt.yscale('log')
-plt.savefig("parton_energy_distribution.pdf")
+plt.xlim(1, 120)
+plt.savefig("../../JETSCAPE-output/parton_energy_distribution.pdf")
 ```

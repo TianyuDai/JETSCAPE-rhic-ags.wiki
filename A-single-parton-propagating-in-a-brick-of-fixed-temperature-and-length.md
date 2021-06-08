@@ -1,9 +1,7 @@
 ## Configuring the XML option file in JETSCAPE
 
-Example of XML for the brick test, JETSCAPE/config/jetscape_user_brick.xml:
+Example of XML for the brick test, JETSCAPE-rhic-ags/config/jetscape_user_brick.xml:
 ```
-<?xml version="1.0"?>
-
 <jetscape>
   
   <nEvents> 10000 </nEvents>
@@ -50,7 +48,7 @@ cd /rhic-ags-school/JETSCAPE-rhic-ags/build
 ```
 
 ## Generating final state partons using Ascii output
-Understanding the raw ASCII JETSCAPE output and processing the raw ASCII JETSCAPE output using `JETSCAPE/examples/FinalStatePartons.cc`
+Understanding the raw ASCII JETSCAPE output and processing the raw ASCII JETSCAPE output using `JETSCAPE-rhic-ags/examples/FinalStatePartons.cc`
 ```
 cd /rhic-ags-school/JETSCAPE-rhic-ags/build
 makedir ../../JETSCAPE-output

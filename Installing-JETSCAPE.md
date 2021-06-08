@@ -37,7 +37,12 @@ cd /rhic_ags_school
 ---
 > ### On RCF (RHIC computing facility)
 >
-> CD in a repository where you have plenty of disk space (say "/sphenix/u/...") and try the following:
+> CD in a repository where you have plenty of disk space (say "/sphenix/u/...") 
+> ```
+> cd /sphenix/user/...
+> ```
+>
+> and try the following:
 > ```
 > singularity build jet.sif docker://jetscape/base:v1.4
 > singularity shell jet.sif

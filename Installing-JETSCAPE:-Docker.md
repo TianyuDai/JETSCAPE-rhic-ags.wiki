@@ -23,9 +23,9 @@ docker run -it -v ~/jetscape-docker:/home/jetscape-user --name myJetscape --user
 
 Install Docker Desktop for Mac: https://docs.docker.com/docker-for-mac/install/
 
-Open Docker, go to Preferences --> Advanced and 
-(i) Set CPUs to max that your computer has (sysctl -n hw.ncpu)
-(ii) Set memory to what you are willing to give Docker
+Open Docker, go to Preferences --> Advanced and:
+1. Set CPUs to max that your computer has (sysctl -n hw.ncpu)
+2. Set memory to what you are willing to give Docker
 
 Then shell into Docker
 ```

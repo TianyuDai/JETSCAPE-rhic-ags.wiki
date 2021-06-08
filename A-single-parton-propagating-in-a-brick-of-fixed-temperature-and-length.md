@@ -45,13 +45,15 @@ Example of XML for the brick test, JETSCAPE/config/jetscape_user_brick.xml:
 ## Running
 
 ```
-cd build
+cd /rhic-ags-school/JETSCAPE-rhic-ags/build
 ./runJetscape ../config/jetscape_user_brick.xml
 ```
 
 ## Generating final state partons using Ascii output
 ```
-./FinalStatePartons brick_out.dat my_final_state_partons.txt
+cd /rhic-ags-school/JETSCAPE-rhic-ags/build
+makedir ../../JETSCAPE-output
+./FinalStatePartons brick_out.dat ../../JETSCAPE-output/my_final_state_partons.txt
 ```
 Understanding the raw ASCII JETSCAPE output and processing the raw ASCII JETSCAPE output using "JETSCAPE/examples/FinalStatePartons.cc"
 

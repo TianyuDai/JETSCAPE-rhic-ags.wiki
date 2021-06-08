@@ -32,7 +32,7 @@ Then shell into Docker
 docker run -it -v ~/jetscape-docker:/home/jetscape-user --name myJetscape jetscape/base:v1.4
 ```
 
-# Windows
+## Windows
 
 Install Docker: https://docs.docker.com/docker-for-windows/install/
 1.	Double-click Docker Desktop Installer.exe to run the installer.

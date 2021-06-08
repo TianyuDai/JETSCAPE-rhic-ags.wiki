@@ -11,7 +11,45 @@ make -j
 ```
 Create a new XML file, `config/jetscape_user_custom.xml`, add the new module into it
 ```
+<jetscape>
+  
+  <nEvents> 10000 </nEvents>
+  
+  <!--  JetScape Writer Settings -->
+  <outputFilename>brick_out</outputFilename>
+  <JetScapeWriterAscii> on </JetScapeWriterAscii>
 
+  <!-- Hard Process -->
+  <Hard>
+    <PGun>
+      <pT>120</pT>
+      <parID>21</parID>
+    </PGun>
+  </Hard>
+  
+  <!-- Hydro  Module  -->
+  <Hydro>
+    <Brick>
+      <T>0.3</T>
+    </Brick>
+  </Hydro>
+  
+  <!--Eloss Modules -->
+  <Eloss>
+
+    <deltaT>0.01</deltaT>
+    <maxT>1</maxT>
+
+    <CustomModule>
+      <name> CustomModule </name>
+      <alpha_s> 0.3 </alpha_s>
+      <pcut> 1.0 </pcut>
+      <cutoff> 1.0 </cutoff>
+    </CustomModule>
+
+  </Eloss>
+  
+</jetscape>
 ```
 Run JETSCAPE with the new energy loss module
 ```

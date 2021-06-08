@@ -56,8 +56,11 @@ makedir ../../JETSCAPE-output
 ```
 
 ## Calculating the single-parton energy distribution using Python script
+```
+cd /rhic-ags-school/JETSCAPE-rhic-ags/analysis
+python3 plot_energy_distribution.py
+```
 JETSCAPE-rhic-ags/analysis/plot_energy_distribution.py
-
 ```
 import numpy as np
 import matplotlib.pyplot as plt

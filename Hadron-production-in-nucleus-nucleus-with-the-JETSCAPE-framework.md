@@ -109,7 +109,7 @@ However, running AA events at different pTHatBins will consume a lot of computat
 # Run p+p collision
 Modify `JETSCAPE-rhic-ags/config/jetscape_user_pp2760.xml` to run p+p collisions at the center of mass energy 200 GeV. 
 
-Write a new configuration file `JETSCAPE-rhic-ags/config/jetscape_user_pp200.xml` based on `JETSCAPE-rhic-ags/config/jetscape_user_pp200.xml`: 
+Write a new configuration file `JETSCAPE-rhic-ags/config/jetscape_user_pp200.xml` based on `JETSCAPE-rhic-ags/config/jetscape_user_pp2760.xml`: 
 ```
 <jetscape>
   

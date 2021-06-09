@@ -105,6 +105,9 @@ cp ../analysis/AAEventGenerator.py .
 python3 AAEventGenerator.py
 ```
 However, running AA events at different pTHatBins will consume a lot of computational time. We recommend to only run in one pTHatBin:[60, 100] as an example. 
+```
+./runJetscape ../config/jetscape_user_pp200.xml
+```
 
 # Run p+p collision
 Modify `JETSCAPE-rhic-ags/config/jetscape_user_pp2760.xml` to run p+p collisions at the center of mass energy 200 GeV. 

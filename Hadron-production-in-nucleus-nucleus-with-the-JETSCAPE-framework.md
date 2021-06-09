@@ -171,7 +171,7 @@ target_link_libraries( AAAnalysis JetScape )
 
 The first parameter of `analysis/AAAnlysis.cc` should be the location of raw data, and the second parameter should be the location of the output file. We run `analysis/AAAnlysis.cc` for both AA data and pp data: 
 ```
-cd /rhic-ags-school/JETSCAPE-ags/build
+cd /rhic-ags-school/JETSCAPE-ags/rhic/build
 ./AAAnalysis ../../JETSCAPE-output/AuAu200 ../../JETSCAPE-output/AuAu200/AuAu200_chargedHadron.txt
 ./AAAnalysis ../../JETSCAPE-output/pp200 ../../JETSCAPE-output/AuAu200/pp200_chargedHadron.txt
 ```

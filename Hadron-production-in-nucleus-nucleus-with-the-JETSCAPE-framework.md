@@ -3,7 +3,7 @@ Use the configuration file `JETSCAPE-rhic-ags/config/jetscape-user-AA200.xml` to
 ```
 <jetscape>
   
-  <nEvents> 500 </nEvents>
+  <nEvents> 2500 </nEvents>
   
   <outputFilename>../../JETSCAPE-output/AuAu200/60.000000</outputFilename>
   <JetScapeWriterAscii> on </JetScapeWriterAscii>
@@ -98,12 +98,13 @@ cd /rhic-ags-school/JETSCAPE-rhic-ags/build
 ./runJetscape ../config/jetscape_user_AA200.xml
 ```
 
-Use a python script to generate configuration files for different pTHatBins, and run A+A collisions in the corresponding pTHatBin: 
+We can also use a python script to generate configuration files for different pTHatBins, and run A+A collisions in the corresponding pTHatBin: 
 ```
 cd /rhic-ags-school/JETSCAPE-rhic-ags/build
 cp ../analysis/AAEventGenerator.py .
 python3 AAEventGenerator.py
 ```
+However, running AA events at different pTHatBins will consume a lot of computational time. We recommend to only run in the pTHatBin=[60, 100] GeV as an example. 
 
 # Run p+p collision
 Modify `JETSCAPE-rhic-ags/config/jetscape_user_pp2760.xml` to run p+p collisions at the center of mass energy 200 GeV. 
@@ -112,7 +113,7 @@ Write a new configuration file `JETSCAPE-rhic-ags/config/jetscape_user_pp200.xml
 ```
 <jetscape>
   
-  <nEvents> 500 </nEvents>
+  <nEvents> 2500 </nEvents>
   
   <outputFilename> /../../JETSCAPE-output/pp200/60.000000 </outputFilename>
   <JetScapeWriterAscii> on </JetScapeWriterAscii>

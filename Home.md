@@ -16,4 +16,4 @@ Once the JETSCAPE framework is compiled, the file "runJetscape" is created in th
 - [A single parton propagating in a brick of fixed temperature and length](https://github.com/TianyuDai/JETSCAPE-rhic-ags/wiki/A-single-parton-propagating-in-a-brick-of-fixed-temperature-and-length)
 - [Adding a new parton energy loss module in JETSCAPE](https://github.com/TianyuDai/JETSCAPE-rhic-ags/wiki/Implement-a-new-energy-loss-module-in-JETSCAPE)
 - [Hadron production in proton-proton with the JETSCAPE framework](https://github.com/TianyuDai/JETSCAPE-rhic-ags/wiki/Hadron-production-in-proton-proton-with-the-JETSCAPE-framework)
-- [Hadron production in proton-proton with the JETSCAPE framework](https://github.com/TianyuDai/JETSCAPE-rhic-ags/wiki/Hadron-production-in-nucleus-nucleus-with-the-JETSCAPE-framework)
+- [Hadron production in nucleus-nucleus with the JETSCAPE framework](https://github.com/TianyuDai/JETSCAPE-rhic-ags/wiki/Hadron-production-in-nucleus-nucleus-with-the-JETSCAPE-framework)

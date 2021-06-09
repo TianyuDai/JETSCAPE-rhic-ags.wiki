@@ -157,6 +157,9 @@ cd /rhic-ags-school/JETSCAPE-ags-rhic/build
 python3 ppEventGenerator.py
 ```
 However, to calculate RAA, we keep the settings for pp collisions compatible with the settings for AA collision, so we only run pp events in only one pTHatBin: [60, 100]. 
+```
+./runJetscape ../config/jetscape_user_pp200.xml
+```
 
 # Calculate RAA
 Now, we have AA events data saved in `JETSCAPE-output/AuAu200/` and pp events data saved in `JETSCAPE-output/p200/`. We can use them to calculate RAA. 

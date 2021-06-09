@@ -157,7 +157,11 @@ However, to calculate RAA, we keep the settings for pp collisions compatible wit
 
 # Calculate RAA
 Now, we have AA events data saved in `JETSCAPE-output/AuAu200/` and pp events data saved in `JETSCAPE-output/p200/`. We can use them to calculate RAA. 
-We use `analysis/AAAnlysis.cc` to extract information of final state charged hadrons from those raw data. The first parameter of `analysis/AAAnlysis.cc` should be the location of raw data, and the second parameter should be the location of the output file. We run `analysis/AAAnlysis.cc` for both AA data and pp data: 
+We use `analysis/AAAnlysis.cc` to extract information of final state charged hadrons from those raw data. We should first compile `analysis/AAAnlysis.cc`to get it run in JETSCAPE framework. To compile `AAAnalysis.cc` with JETSCAPE, add the following content to `JETSCAPE-rhic-ags/CMakeList.txt`: 
+```
+```
+
+The first parameter of `analysis/AAAnlysis.cc` should be the location of raw data, and the second parameter should be the location of the output file. We run `analysis/AAAnlysis.cc` for both AA data and pp data: 
 ```
 cd /rhic-ags-school/JETSCAPE-ags/rhic/analysis
 ./AAAnalysis ../../JETSCAPE-output/AuAu200 ../../JETSCAPE-output/AuAu200/AuAu200_chargedHadron.txt

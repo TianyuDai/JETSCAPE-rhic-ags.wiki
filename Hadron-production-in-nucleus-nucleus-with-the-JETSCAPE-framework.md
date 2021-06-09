@@ -104,7 +104,7 @@ cd /rhic-ags-school/JETSCAPE-rhic-ags/build
 cp ../analysis/AAEventGenerator.py .
 python3 AAEventGenerator.py
 ```
-However, running AA events at different pTHatBins will consume a lot of computational time. We recommend to only run in the pTHatBin=[60, 100] GeV as an example. 
+However, running AA events at different pTHatBins will consume a lot of computational time. We recommend to only run in one pTHatBin:[60, 100] as an example. 
 
 # Run p+p collision
 Modify `JETSCAPE-rhic-ags/config/jetscape_user_pp2760.xml` to run p+p collisions at the center of mass energy 200 GeV. 
@@ -147,9 +147,23 @@ Write a new configuration file `JETSCAPE-rhic-ags/config/jetscape_user_pp200.xml
 </jetscape>
 ```
 
-Use the python script `ppEventGenerator.py` to generate p+p collisions at different pTHatBins: 
+The python script `ppEventGenerator.py` enables us to generate p+p collisions at different pTHatBins: 
 ```
 mkdir /rhic-ags-school/JETSCAPE-output/pp200
 cd /rhic-ags-school/JETSCAPE-ags-rhic/build
 python3 ppEventGenerator.py
+```
+However, to calculate RAA, we keep the settings for pp collisions compatible with the settings for AA collision, so we only run pp events in only one pTHatBin: [60, 100]. 
+
+# Calculate RAA
+Now, we have AA events data saved in `JETSCAPE-output/AuAu200/` and pp events data saved in `JETSCAPE-output/p200/`. We can use them to calculate RAA. 
+We use `analysis/AAAnlysis.cc` to extract information of final state charged hadrons from those raw data. The first parameter of `analysis/AAAnlysis.cc` should be the location of raw data, and the second parameter should be the location of the output file. We run `analysis/AAAnlysis.cc` for both AA data and pp data: 
+```
+cd /rhic-ags-school/JETSCAPE-ags/rhic/analysis
+./AAAnalysis ../../JETSCAPE-output/AuAu200 ../../JETSCAPE-output/AuAu200/AuAu200_chargedHadron.txt
+./AAAnalysis ../../JETSCAPE-output/pp200 ../../JETSCAPE-output/AuAu200/pp200_chargedHadron.txt
+```
+We then use the python script `plot_RAA.py` to generate a figure of charge hadron RAA at the center of mass energy as 200 GeV. 
+```
+python3 plot_RAA.py
 ```
